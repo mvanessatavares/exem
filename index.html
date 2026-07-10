@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículo Online</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+        }
+
+        .container{
+            width:80%;
+            max-width:1000px;
+            margin:30px auto;
+            background:white;
+            display:flex;
+            box-shadow:0 0 10px rgba(0,0,0,.2);
+        }
+
+        .esquerda{
+            width:35%;
+            background:#1f3c88;
+            color:white;
+            padding:30px;
+        }
+
+        .direita{
+            width:65%;
+            padding:30px;
+        }
+
+        img{
+            width:200px;
+            height:190px;
+            border-radius:50%;
+            display:block;
+            margin:auto;
+            border:5px solid white;
+        }
+
+        h1{
+            text-align:center;
+            margin-top:20px;
+            margin-bottom:5px;
+        }
+
+        h3{
+            text-align:center;
+            font-weight:normal;
+            margin-bottom:20px;
+        }
+
+        h2{
+            color:#1f3c88;
+            border-bottom:2px solid #1f3c88;
+            margin:20px 0 10px;
+            padding-bottom:5px;
+        }
+
+        .esquerda h2{
+            color:white;
+            border-color:white;
+        }
+
+        p{
+            margin:8px 0;
+            line-height:1.6;
+        }
+
+        ul{
+            margin-left:20px;
+            margin-top:10px;
+        }
+
+        li{
+            margin-bottom:8px;
+        }
+
+        .info{
+            margin-top:20px;
+        }
+
+        .habilidade{
+            background:#ddd;
+            border-radius:20px;
+            margin-bottom:10px;
+        }
+
+        .barra{
+            background:#4CAF50;
+            color:white;
+            padding:5px;
+            border-radius:20px;
+            text-align:center;
+        }
+
+        footer{
+            text-align:center;
+            margin-top:30px;
+            color:gray;
+        }
+
+        @media(max-width:768px){
+
+            .container{
+                flex-direction:column;
+                width:95%;
+            }
+
+            .esquerda,
+            .direita{
+                width:100%;
+            }
+
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="esquerda">
+
+        <img src="fotoeu.jpeg" alt="Foto">
+
+        <h1>Vanessa Lira</h1>
+        <h3>Desenvolvedor</h3>
+
+        <h2>Contato</h2>
+
+        <div class="info">
+            <p>📧 vanessa@email.com</p>
+            <p>📱 (83) 99999-9999</p>
+            <p>📍 Sumé - PB</p>
+            <p>🌐 www.meusite.com</p>
+        </div>
+
+        <h2>Habilidades</h2>
+
+        <p>HTML</p>
+        <div class="habilidade">
+            <div class="barra" style="width:95%;">
+                95%
+            </div>
+        </div>
+
+        <p>CSS</p>
+        <div class="habilidade">
+            <div class="barra" style="width:90%;">
+                90%
+            </div>
+        </div>
+
+        <p>JavaScript</p>
+        <div class="habilidade">
+            <div class="barra" style="width:80%;">
+                80%
+            </div>
+        </div>
+
+        <p>Git/GitHub</p>
+        <div class="habilidade">
+            <div class="barra" style="width:75%;">
+                75%
+            </div>
+        </div>
+
+    </div>
+
+    <div class="direita">
+
+        <h2>Sobre Mim</h2>
+
+        <p>
+            Sou estudante de Desenvolvimento de Sistemas, apaixonado por tecnologia,
+            programação e desenvolvimento web. Busco oportunidades para aprender
+            continuamente e desenvolver soluções criativas.
+        </p>
+
+        <h2>Formação</h2>
+
+        <p><strong>Curso Técnico em Desenvolvimento de Sistemas</strong></p>
+        <p>Escola Técnica José Gonçalves de Queiroz</p>
+        <p>2024 - Atual</p>
+
+        <h2>Experiência</h2>
+
+        <p><strong>Projeto Portfólio Online</strong></p>
+
+        <ul>
+            <li>Criação de páginas em HTML e CSS.</li>
+            <li>Uso de JavaScript para interatividade.</li>
+            <li>Publicação utilizando GitHub Pages.</li>
+        </ul>
+
+        <h2>Cursos</h2>
+
+        <ul>
+            <li>HTML5 e CSS3</li>
+            <li>JavaScript Básico</li>
+            <li>Git e GitHub</li>
+            <li>Lógica de Programação</li>
+        </ul>
+
+        <h2>Idiomas</h2>
+
+        <ul>
+            <li>Português - Nativo</li>
+            <li>Inglês - Básico</li>
+        </ul>
+
+        <footer>
+            © 2026 - Currículo Online
+        </footer>
+
+    </div>
+
+</div>
+
+</body>
+</html>
